@@ -13,6 +13,7 @@ create table if not exists public.cs_posts (
   language text,
   code text,
   repository_url text,
+  media_url text,
   tags text[] not null default '{}',
   created_at timestamptz not null default now()
 );
@@ -107,3 +108,10 @@ using (bucket_id = 'cs-post-media');
 drop policy if exists "cs media guest upload" on storage.objects;
 create policy "cs media guest upload" on storage.objects for insert to anon, authenticated
 with check (bucket_id = 'cs-post-media');
+
+-- Explicit table grants for the temporary guest mode policies above.
+grant select, insert on public.cs_posts to anon, authenticated;
+grant select, insert on public.cs_projects to anon, authenticated;
+grant select, insert on public.cs_comments to anon, authenticated;
+grant select, insert, delete on public.cs_likes to anon, authenticated;
+grant select, insert, delete on public.cs_follows to anon, authenticated;

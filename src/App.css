@@ -64,3 +64,6 @@ body{background:radial-gradient(ellipse at 48% -18%,#102719 0%,#07100b 48%,#0307
 .auth-success b{font-size:12px}.auth-success small{font-size:10px;color:#9db4a2;overflow-wrap:anywhere}
 .auth-signout{justify-content:center;background:#291313;border:1px solid #633333;color:#ffb5b5}
 @media(max-width:700px){.auth-placeholder{display:none}}
+
+.auth-top-btn{color:#7fe7a3;border-color:#28543a;background:#0c1b11}
+.auth-top-btn:hover{background:#153321;border-color:#3e9d61}

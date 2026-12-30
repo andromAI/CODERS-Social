@@ -7,11 +7,7 @@ type Post = { id:string; author_name:string; author_handle:string; body:string; 
 type Project = { id:string; owner_name:string; owner_handle:string; title:string; description:string; repository_url:string; website_url:string|null; language:string|null; topics:string[]; created_at:string };
 const languages=["JavaScript","TypeScript","Python","Java","C#","C++","C","Go","Rust","PHP","Ruby","Swift","Kotlin","Dart","HTML","CSS","SQL","Bash","Other"];
 const demoPosts:Post[]=[
- {id:"demo-1",author_name:"Maya Chen",author_handle:"mayacodes",body:"Just shipped a tiny component library. What small developer-experience improvement made the biggest difference in your workflow?",language:"TypeScript",code:"type ButtonProps = { label: string; onClick: () => void };
-
-export function Button({ label, onClick }: ButtonProps) {
-  return <button onClick={onClick}>{label}</button>;
-}",repository_url:"https://github.com",tags:["React","DesignSystems","DX"],created_at:new Date(Date.now()-18*60000).toISOString(),likes:128,comments:24},
+ {id:"demo-1",author_name:"Maya Chen",author_handle:"mayacodes",body:"Just shipped a tiny component library. What small developer-experience improvement made the biggest difference in your workflow?",language:"TypeScript",code:`type ButtonProps = { label: string; onClick: () => void };\n\nexport function Button({ label, onClick }: ButtonProps) {\n  return <button onClick={onClick}>{label}</button>;\n}`,repository_url:"https://github.com",tags:["React","DesignSystems","DX"],created_at:new Date(Date.now()-18*60000).toISOString(),likes:128,comments:24},
  {id:"demo-2",author_name:"Noah Williams",author_handle:"noahbuilds",body:"Readable code is a feature. Future-you is a real user, and future-you deserves a good experience.",language:"",code:null,repository_url:null,tags:["CleanCode","Engineering"],created_at:new Date(Date.now()-42*60000).toISOString(),likes:86,comments:13},
  {id:"demo-3",author_name:"Sara Rahimi",author_handle:"sara.dev",body:"Looking for contributors for a beginner-friendly open-source accessibility project. Good first issues, kind reviews, and lots to learn.",language:"Python",code:null,repository_url:"https://github.com",tags:["OpenSource","Accessibility"],created_at:new Date(Date.now()-3600000).toISOString(),likes:203,comments:37}
 ];

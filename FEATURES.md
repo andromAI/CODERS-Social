@@ -67,7 +67,7 @@ Authentication is intentionally deferred. The current app runs in guest mode and
 30. Change theme and compact layout preferences.
 
 ## Supabase setup
-1. Copy .env.example to .env.local for local development and fill in the project URL and public anon key.
+1. Copy .env.example to .env for local development and fill in the project URL and public anon key.
 2. Run supabase/schema.sql in the Supabase SQL Editor.
 3. For a remote build, make the same two VITE_ values available through the project's .env file as requested by the project owner. Only the public anon key is suitable for browser code. Never use a service-role key in this app.
 4. Authentication, private profiles, secure ownership, and production-grade anti-spam rules are a later phase. The SQL currently enables temporary public guest writes; do not treat this as production-secure.
